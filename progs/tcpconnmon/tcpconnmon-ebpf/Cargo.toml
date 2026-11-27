@@ -1,0 +1,17 @@
+[package]
+name = "tcpconnmon-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+tcpconnmon-common = { path = "../tcpconnmon-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "tcpconnmon"
+path = "src/main.rs"

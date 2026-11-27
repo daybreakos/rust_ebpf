@@ -1,0 +1,3 @@
+# The loader needs CAP_BPF/CAP_NET_ADMIN (normally root). Run the built binary
+# with `sudo ./target/release/tcpconnmon` rather than via a cargo runner so
+# that `cargo test` does not also require sudo.
